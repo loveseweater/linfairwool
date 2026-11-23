@@ -20,32 +20,87 @@ function pageType(path: string): string {
   return 'website'
 }
 
-// SERP 展示预算：title≈60 字符 / description≈160 字符，超出部分被截断且权重极低。
-// 与 scripts/fix-head.mjs 的静态裁剪保持同一规则（2026-11-13 第二批）。
-function trimSeg(s: string, max: number): string {
-  if (s.length <= max) return s
-  let c = s.slice(0, max)
-  const sp = c.lastIndexOf(' ')
-  if (sp > max * 0.5) c = c.slice(0, sp)
-  return c.replace(/[\s,;:.\-–—&/|]+$/, '')
+// ─────────────────────────────────────────────────────────────────────────────
+// SERP 标题/摘要裁剪（2026-11-22 重写，解决周检 M-N1）
+// 旧实现的两个缺陷：① 贪心拼段时首段超长就 break，导致 81/93 页丢失 '| LINFAIR'
+// ② 在最后一个空格硬切，产生 "…Quiet" / "…reaches your" 这类虚词悬空与半句。
+// 新规则：品牌后缀作为锚点先预留；正文在词边界/标点处截断；末尾虚词逐个剔除；
+// 描述优先在完整句号处收尾。scripts/fix-head.mjs 有完全同步的静态版实现。
+// ─────────────────────────────────────────────────────────────────────────────
+
+/** 悬空虚词：作为标题/摘要最后一个词时读起来不完整，需继续向前截断 */
+const STOPWORDS = new Set([
+  'a', 'an', 'the', 'and', 'or', 'but', 'nor', 'so', 'yet', 'for',
+  'of', 'to', 'in', 'on', 'at', 'by', 'with', 'from', 'about', 'into', 'onto', 'over', 'under',
+  'as', 'is', 'are', 'was', 'were', 'be', 'been', 'being', 'has', 'have', 'had',
+  'this', 'that', 'these', 'those', 'it', 'its', 'his', 'her', 'their', 'our', 'your', 'my',
+  'which', 'who', 'whom', 'whose', 'what', 'when', 'where', 'why', 'how',
+  'not', 'no', 'if', 'then', 'than', 'while', 'per', 'via', 'all', 'any', 'each', 'every',
+  'more', 'most', 'other', 'some', 'such', 'only', 'own', 'same', 'too', 'very', 'can', 'will', 'just',
+  'telling', 'tells', 'using', 'used', 'making', 'getting', 'reaches', 'into',
+])
+
+const toWords = (s: string) => s.split(/\s+/).filter(Boolean)
+function endsWithStopword(s: string): boolean {
+  const last = toWords(s).pop() || ''
+  return STOPWORDS.has(last.toLowerCase().replace(/[^a-z]/g, ''))
+}
+
+/** 去掉尾部残标点，并反复剔除末尾虚词，直到最后一个词是实词 */
+function tidy(s: string, minWords = 3): string {
+  let out = s.replace(/[\s,;:.!?\-–—&/|]+$/, '')
+  const w = toWords(out)
+  while (w.length > minWords && endsWithStopword(w.join(' '))) {
+    w.pop()
+    out = w.join(' ').replace(/[\s,;:.!?\-–—&/|]+$/, '')
+  }
+  return out
 }
 
 export function capTitle(raw: string, max = 60): string {
   if (raw.length <= max) return raw
   const segs = raw.split(' | ')
-  let out = segs[0]
-  for (let i = 1; i < segs.length; i++) {
-    const cand = out + ' | ' + segs[i]
-    if (cand.length <= max) { out = cand; continue }
-    const room = max - out.length - 3
-    if (room >= 15 && i === segs.length - 1) out = out + ' | ' + trimSeg(segs[i], room)
-    break
+  const isBrandTail = segs.length > 1 && /LINFAIR/.test(segs[segs.length - 1])
+  const suffix = isBrandTail ? ' | ' + segs[segs.length - 1] : ''
+  const main = isBrandTail ? segs.slice(0, -1).join(' | ') : raw
+  const budget = max - suffix.length
+  if (main.length <= budget) return main + suffix
+
+  // 1) 优先在标点（? . : ; ,）后截断，要求至少保留 45% 预算的正文
+  const puncts: number[] = []
+  for (let i = 0; i < main.length && i < budget; i++) {
+    if (/[?.!:;,]/.test(main[i]) && i + 1 >= budget * 0.45) puncts.push(i + 1)
   }
-  return trimSeg(out, max)
+  // 2) 否则退到词边界
+  const at = puncts.length ? puncts[puncts.length - 1] : main.lastIndexOf(' ', budget)
+  let cut = main.slice(0, at > 0 ? at : budget)
+  cut = tidy(cut)
+  return cut + suffix
 }
 
 export function capDesc(raw: string, max = 160): string {
-  return trimSeg(raw, max)
+  if (raw.length <= max && /[.!?]$/.test(raw.trim())) return raw
+  const cut = raw.slice(0, max)
+  // 1) 最后一句完整句号（后接空格或到末尾）。
+  //    必须有下限：首句过短时（如 "Contact LINFAIR for quotes." 只有 44 字符）
+  //    宁可退到逗号处，也不能把 160 字符的摘要砍成 40 字符（2026-11-23 修）。
+  const minSentence = max * 0.55
+  const sentences: number[] = []
+  for (let i = 0; i < cut.length - 1; i++) {
+    if (/[.!?]/.test(cut[i]) && (cut[i + 1] === ' ' || i === cut.length - 1) && i + 1 >= minSentence) sentences.push(i + 1)
+  }
+  // 2) 退到逗号/分号/冒号（要求 ≥ 60% 长度）
+  const clauses: number[] = []
+  for (let i = 0; i < cut.length - 1; i++) {
+    if (/[,;:]/.test(cut[i]) && i + 1 >= max * 0.6) clauses.push(i + 1)
+  }
+  const at = sentences.length ? sentences[sentences.length - 1]
+    : clauses.length ? clauses[clauses.length - 1]
+      : cut.lastIndexOf(' ', max)
+  let out = tidy(cut.slice(0, at > 0 ? at : max), 5)
+  // 3) 原文被截断且未以句号收尾 → 补句末标点，杜绝半句
+  if (raw.length > max && !/[.!?]$/.test(out)) out += '.'
+  return out
 }
 
 /** 统一维护 robots meta：正常页 index, follow；空态页 noindex, nofollow。

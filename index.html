@@ -33,14 +33,11 @@
     <meta name="twitter:description" content="Professional women's knitwear manufacturer — cashmere blends, fleece-lined sweaters, OEM/ODM services." />
     <meta name="twitter:image" content="https://linfairwool.cn/logo.png" />
 
-    <!-- Hreflang -->
+    <!-- Hreflang
+         2026-11-23 收窄：站点只有英文版。原先对 es/fr/de/pt/ru/zh 都声明同一 URL，
+         等于把每个内页标注成"同一地址的 7 个语言版本"，属错误标注（Google 会忽略
+         并在 GSC 报 hreflang 冲突）。只保留 en + x-default。 -->
     <link rel="alternate" hreflang="en" href="https://linfairwool.cn/" />
-    <link rel="alternate" hreflang="es" href="https://linfairwool.cn/" />
-    <link rel="alternate" hreflang="fr" href="https://linfairwool.cn/" />
-    <link rel="alternate" hreflang="de" href="https://linfairwool.cn/" />
-    <link rel="alternate" hreflang="pt" href="https://linfairwool.cn/" />
-    <link rel="alternate" hreflang="ru" href="https://linfairwool.cn/" />
-    <link rel="alternate" hreflang="zh" href="https://linfairwool.cn/" />
     <link rel="alternate" hreflang="x-default" href="https://linfairwool.cn/" />
 
     <!-- JSON-LD Structured Data: Organization + LocalBusiness (GEO: 实体一致性) -->
@@ -142,7 +139,11 @@
     <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
     <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
     <meta name="p:domain_verify" content="0ad41f8db9b89e75daf9f073b959aa8d"/>
-    <meta name="google-site-verification" content="" />
+    <!-- Google Search Console 验证：把 GSC「网址前缀」资源给的 token 填到下面，
+         或改用 DNS TXT 记录验证（推荐，覆盖裸域+www）。当前为空占位，等于未验证。 -->
+    <!-- <meta name="google-site-verification" content="" /> -->
+    <!-- Bing Webmaster Tools 验证同理 -->
+    <!-- <meta name="msvalidate.01" content="" /> -->
     <meta name="format-detection" content="telephone=no" />
     <!-- 注意：此处不要放 <meta http-equiv="Cache-Control">。
          HTML 的缓存策略统一由 public/_headers 控制（max-age=0, must-revalidate）；

@@ -28,37 +28,73 @@ function walk(dir, acc = []) {
 
 const escAttr = (s) => s.replace(/&(?!#?\w+;)/g, '&amp;').replace(/"/g, '&quot;')
 
-// ── 长度裁剪（2026-11-13 第二批）：SERP 展示 title≈60ch / description≈160ch ──
+// ── 长度裁剪（2026-11-22 重写，同步 src/hooks/usePageTitle.ts；解决周检 M-N1）──
+// 旧规则：贪心拼段丢品牌 + 最后空格硬切 → 81/93 丢品牌、14 页虚词悬空、58 页半句。
+// 新规则：品牌后缀锚定预留 → 正文词边界/标点截断 → 剔除末尾虚词 → 描述句号收尾。
 const decodeEnt = (s) => s.replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'")
 const encodeEnt = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
-// 按词边界截断，去掉结尾残标点，避免半截实体
-function trimSeg(s, max) {
-  if (s.length <= max) return s
-  let c = s.slice(0, max)
-  const sp = c.lastIndexOf(' ')
-  if (sp > max * 0.5) c = c.slice(0, sp)
-  return c.replace(/[\s,;:.\-–—&/|]+$/, '')
+
+const STOPWORDS = new Set([
+  'a', 'an', 'the', 'and', 'or', 'but', 'nor', 'so', 'yet', 'for',
+  'of', 'to', 'in', 'on', 'at', 'by', 'with', 'from', 'about', 'into', 'onto', 'over', 'under',
+  'as', 'is', 'are', 'was', 'were', 'be', 'been', 'being', 'has', 'have', 'had',
+  'this', 'that', 'these', 'those', 'it', 'its', 'his', 'her', 'their', 'our', 'your', 'my',
+  'which', 'who', 'whom', 'whose', 'what', 'when', 'where', 'why', 'how',
+  'not', 'no', 'if', 'then', 'than', 'while', 'per', 'via', 'all', 'any', 'each', 'every',
+  'more', 'most', 'other', 'some', 'such', 'only', 'own', 'same', 'too', 'very', 'can', 'will', 'just',
+  'telling', 'tells', 'using', 'used', 'making', 'getting', 'reaches', 'into',
+])
+const toWords = (s) => s.split(/\s+/).filter(Boolean)
+function endsWithStopword(s) {
+  const last = toWords(s).pop() || ''
+  return STOPWORDS.has(last.toLowerCase().replace(/[^a-z]/g, ''))
 }
-// title：按 " | " 分段贪心拼接；放不下的最后一段截词而非整个丢弃
+function tidy(s, minWords = 3) {
+  let out = s.replace(/[\s,;:.!?\-–—&/|]+$/, '')
+  const w = toWords(out)
+  while (w.length > minWords && endsWithStopword(w.join(' '))) {
+    w.pop()
+    out = w.join(' ').replace(/[\s,;:.!?\-–—&/|]+$/, '')
+  }
+  return out
+}
 function capTitle(raw, max = 60) {
   const dec = decodeEnt(raw)
   if (dec.length <= max) return raw
   const segs = dec.split(' | ')
-  let out = segs[0]
-  for (let i = 1; i < segs.length; i++) {
-    const cand = out + ' | ' + segs[i]
-    if (cand.length <= max) { out = cand; continue }
-    const room = max - out.length - 3
-    if (room >= 15 && i === segs.length - 1) out = out + ' | ' + trimSeg(segs[i], room)
-    break
+  const isBrandTail = segs.length > 1 && /LINFAIR/.test(segs[segs.length - 1])
+  const suffix = isBrandTail ? ' | ' + segs[segs.length - 1] : ''
+  const main = isBrandTail ? segs.slice(0, -1).join(' | ') : dec
+  const budget = max - suffix.length
+  if (main.length <= budget) return encodeEnt(main + suffix)
+  const puncts = []
+  for (let i = 0; i < main.length && i < budget; i++) {
+    if (/[?.!:;,]/.test(main[i]) && i + 1 >= budget * 0.45) puncts.push(i + 1)
   }
-  return encodeEnt(trimSeg(out, max))
+  const at = puncts.length ? puncts[puncts.length - 1] : main.lastIndexOf(' ', budget)
+  const cut = tidy(main.slice(0, at > 0 ? at : budget))
+  return encodeEnt(cut + suffix)
 }
-// description：整体词边界截断
 function capDesc(raw, max = 160) {
   const dec = decodeEnt(raw)
-  if (dec.length <= max) return raw
-  return encodeEnt(trimSeg(dec, max))
+  if (dec.length <= max && /[.!?]$/.test(dec.trim())) return raw
+  const cut = dec.slice(0, max)
+  // 句号下限：首句过短时不要停在首句（否则 160 字符摘要会被砍成 40 字符），与 usePageTitle.ts 同步
+  const minSentence = max * 0.55
+  const sentences = []
+  for (let i = 0; i < cut.length - 1; i++) {
+    if (/[.!?]/.test(cut[i]) && (cut[i + 1] === ' ' || i === cut.length - 1) && i + 1 >= minSentence) sentences.push(i + 1)
+  }
+  const clauses = []
+  for (let i = 0; i < cut.length - 1; i++) {
+    if (/[,;:]/.test(cut[i]) && i + 1 >= max * 0.6) clauses.push(i + 1)
+  }
+  const at = sentences.length ? sentences[sentences.length - 1]
+    : clauses.length ? clauses[clauses.length - 1]
+      : cut.lastIndexOf(' ', max)
+  let out = tidy(cut.slice(0, at > 0 ? at : max), 5)
+  if (dec.length > max && !/[.!?]$/.test(out)) out += '.'
+  return encodeEnt(out)
 }
 
 /**

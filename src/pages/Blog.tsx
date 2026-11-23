@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { usePageTitle } from '../hooks/usePageTitle'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
@@ -6,12 +7,55 @@ import HeroCarousel from '../components/ui/HeroCarousel'
 import { useSiteData } from '../utils/useSiteData'
 import { useLang } from '../context/LanguageContext'
 
+const SITE_URL = 'https://linfairwool.cn'
+
 export default function Blog() {
     usePageTitle('Blog & Knitwear Insights | LINFAIR', '/blog',
       'Knitwear manufacturing insights from LINFAIR: sourcing guides, MOQ and pricing breakdowns, wool vs cashmere comparisons, and fall/winter knitwear trends for fashion brands.')
 
   const { t } = useLang()
   const { blogPosts, siteContent } = useSiteData()
+
+  // GEO/SEO：列表页补 CollectionPage + ItemList —— 之前 /blog/ 没有任何结构化数据，
+  // 62 篇文章只能靠 HTML 链接被发现；ItemList 让爬虫与 AI 引擎一页拿全入口。
+  useEffect(() => {
+    const id = 'blog-jsonld'
+    document.getElementById(id)?.remove()
+    if (!blogPosts?.length) return
+    const script = document.createElement('script')
+    script.type = 'application/ld+json'
+    script.id = id
+    script.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'CollectionPage',
+          '@id': `${SITE_URL}/blog/#page`,
+          url: `${SITE_URL}/blog/`,
+          name: 'Blog & Knitwear Insights | LINFAIR',
+          description: 'Sourcing guides, MOQ and pricing breakdowns, fibre comparisons and seasonal trend reports for knitwear buyers.',
+          inLanguage: 'en',
+          isPartOf: { '@id': `${SITE_URL}/#website` },
+          about: { '@id': `${SITE_URL}/#organization` },
+        },
+        {
+          '@type': 'ItemList',
+          '@id': `${SITE_URL}/blog/#list`,
+          numberOfItems: blogPosts.length,
+          itemListOrder: 'https://schema.org/ItemListOrderDescending',
+          itemListElement: blogPosts.map((p, i) => ({
+            '@type': 'ListItem',
+            position: i + 1,
+            name: p.title,
+            url: `${SITE_URL}/blog/${p.id}/`,
+          })),
+        },
+      ],
+    })
+    document.head.appendChild(script)
+    return () => void document.getElementById(id)?.remove()
+  }, [blogPosts])
+
   return (
     <>
       {/* Hero */}

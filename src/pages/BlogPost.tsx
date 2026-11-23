@@ -40,14 +40,36 @@ function BlogPostSchema({ post }: { post: BlogPostData }) {
     const d = new Date(post.date)
     const iso = isNaN(d.getTime()) ? undefined : d.toISOString()
     const img = post.image.startsWith('http') ? post.image : `https://linfairwool.cn${post.image}`
+    const pageUrl = `https://linfairwool.cn/blog/${post.id}/`
+    // 实体一致性（GEO）：author / publisher / isPartOf 全部回指站内 Organization 与 WebSite 的 @id，
+    // 让 AI 引擎把每篇文章归到同一个品牌实体，而不是每页各自造一个 "LINFAIR Wool" 字符串。
+    const ORG = { '@type': 'Organization', '@id': 'https://linfairwool.cn/#organization', name: 'LINFAIR', url: 'https://linfairwool.cn/' }
+    const stripped = post.content.replace(/[#*|>\[\]()]/g, ' ')
     const article: Record<string, unknown> = {
       '@type': 'Article',
+      '@id': `${pageUrl}#article`,
       headline: post.title,
       description: post.excerpt,
       image: img,
-      author: { '@type': 'Organization', name: 'LINFAIR Wool' },
-      publisher: { '@type': 'Organization', name: 'LINFAIR Wool', logo: { '@type': 'ImageObject', url: 'https://linfairwool.cn/logo.png' } },
-      mainEntityOfPage: `https://linfairwool.cn/blog/${post.id}`,
+      url: pageUrl,
+      author: ORG,
+      publisher: {
+        ...ORG,
+        logo: { '@type': 'ImageObject', url: 'https://linfairwool.cn/logo.png', width: 400, height: 224 },
+      },
+      mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
+      // GEO：把文章挂到站点实体下，AI 引擎更容易归因到品牌主体
+      isPartOf: { '@type': 'WebSite', name: 'LINFAIR', url: 'https://linfairwool.cn/', '@id': 'https://linfairwool.cn/#website' },
+      inLanguage: 'en',
+      articleSection: post.category,
+      isAccessibleForFree: true,
+      wordCount: stripped.split(/\s+/).filter(Boolean).length,
+      keywords: [
+        post.category,
+        'knitwear manufacturing',
+        'sweater manufacturer China',
+        post.title.split(/[:,?–—]/)[0].trim(),
+      ].filter(Boolean).join(', '),
     }
     if (iso) { article.datePublished = iso; article.dateModified = iso }
     const faqs = extractFaqs(post.content)
@@ -58,6 +80,16 @@ function BlogPostSchema({ post }: { post: BlogPostData }) {
         mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
       })
     }
+    // GEO/SEO：面包屑层级（Home > Blog > Article），与 ProductDetail 保持一致。
+    // 用带尾斜杠的 200 URL，避免 canonical 指向 308 重定向。
+    graph.push({
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://linfairwool.cn/' },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://linfairwool.cn/blog/' },
+        { '@type': 'ListItem', position: 3, name: post.title, item: `https://linfairwool.cn/blog/${post.id}/` },
+      ],
+    })
     const script = document.createElement('script')
     script.type = 'application/ld+json'
     script.id = id
@@ -219,6 +251,22 @@ export default function BlogPost() {
   return (
     <>
       <BlogPostSchema post={post} />
+      {/* ── Breadcrumb：必须与 JSON-LD 的 BreadcrumbList 一致（Google 明确要求面包屑结构化数据有对应的可见导航） ── */}
+      <nav aria-label="Breadcrumb" className="bg-warm border-b border-black/5">
+        <div className="container-custom py-4 text-xs text-text-light">
+          <ol className="flex flex-wrap items-center gap-2">
+            <li>
+              <Link to="/" className="hover:text-accent transition-colors">Home</Link>
+            </li>
+            <li aria-hidden="true">/</li>
+            <li>
+              <Link to="/blog" className="hover:text-accent transition-colors">Blog</Link>
+            </li>
+            <li aria-hidden="true">/</li>
+            <li className="text-primary font-medium" aria-current="page">{post.title}</li>
+          </ol>
+        </div>
+      </nav>
       {/* Hero */}
       <section className="relative py-16 md:py-24 bg-primary overflow-hidden">
         <div className="absolute inset-0">

@@ -50,7 +50,9 @@ export default function ProductDetail() {
       meta.setAttribute('name', 'description')
       document.head.appendChild(meta)
     }
-    meta.setAttribute('content', product.longDescription?.slice(0, 300) ?? product.description)
+    // 周检 M-N1：旧写法 slice(0,300) 直接从中间切断句子（58/93 页 desc 半句的主因），
+    // 改用统一 capDesc —— 在完整句号/子句边界收尾并补句末标点。
+    meta.setAttribute('content', capDesc(product.longDescription ?? product.description ?? ''))
 
     if (product.keywords?.length) {
       let kw = document.querySelector<HTMLMetaElement>('meta[name="keywords"]')

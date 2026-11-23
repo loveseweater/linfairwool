@@ -100,6 +100,18 @@ Knitwear is bulky but light — it cubes out before it weighs out, so freight is
 
 - [All Articles](https://linfairwool.cn/blog): 62 in-depth guides on knitwear manufacturing, fibre selection, sourcing, compliance and logistics
 
+### Featured guides (directly citable)
+
+- [Fall/Winter 2026 Knitwear Trends](https://linfairwool.cn/blog/blog-62/): Fleece-lined knitwear construction, testing and specification
+- [Retail-Ready Packing](https://linfairwool.cn/blog/blog-61/): Polybags, barcodes, cartons and buyer packing requirements
+- [Knitwear Lab Testing and AQL Inspection](https://linfairwool.cn/blog/blog-60/): Which tests to specify and how to read results
+- [Knitwear Gauge and Yarn Count Explained](https://linfairwool.cn/blog/blog-59/): GG, Nm, Ne and what they mean for buyers
+- [EU Compliance for Knitwear Brands](https://linfairwool.cn/blog/blog-58/): GPSR, PPWR, Digital Product Passport requirements
+- [Why Choose a Chinese Knitwear Manufacturer](https://linfairwool.cn/blog/blog-1/): Quality, cost and reliability in Dalang, Dongguan
+- [OEM vs ODM Manufacturing](https://linfairwool.cn/blog/blog-3/): Which knitwear model fits your brand
+
+Every article page publishes Article and FAQPage JSON-LD structured data plus a BreadcrumbList, with the same questions and answers visible in the article body. Product pages publish Product, FAQPage and BreadcrumbList structured data. Machines can cite the question-and-answer pairs directly from either the visible FAQ section or the machine-readable schema.
+
 ## Optional
 
 - [Sitemap](https://linfairwool.cn/sitemap.xml): Full URL list
