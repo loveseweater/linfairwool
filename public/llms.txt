@@ -98,10 +98,15 @@ Knitwear is bulky but light — it cubes out before it weighs out, so freight is
 
 ## Blog
 
-- [All Articles](https://linfairwool.cn/blog): 62 in-depth guides on knitwear manufacturing, fibre selection, sourcing, compliance and logistics
+- [All Articles](https://linfairwool.cn/blog): 67 in-depth guides on knitwear manufacturing, fibre selection, sourcing, compliance and logistics
 
 ### Featured guides (directly citable)
 
+- [2026 Knitwear Duty Reset](https://linfairwool.cn/blog/blog-63/): How to compare landed cost, origin rules and duty stacks by HTS subheading before moving production
+- [EU Digital Product Passport for Knitwear](https://linfairwool.cn/blog/blog-64/): What ESPR requires in 2026, what is only planned, and the supplier data to collect now
+- [Wool Prices 2026](https://linfairwool.cn/blog/blog-65/): Specifying merino knitwear when fine microns keep rising — micron bands, substitution ladders and test plans
+- [How AI Search Cites Knitwear Suppliers](https://linfairwool.cn/blog/blog-66/): GEO checklist for B2B manufacturers — structured facts, visible FAQ and entity consistency
+- [AW26/27 Knitwear Trends Buyers Can Use](https://linfairwool.cn/blog/blog-67/): What seven published trend reports agree on, and how to turn it into a range plan
 - [Fall/Winter 2026 Knitwear Trends](https://linfairwool.cn/blog/blog-62/): Fleece-lined knitwear construction, testing and specification
 - [Retail-Ready Packing](https://linfairwool.cn/blog/blog-61/): Polybags, barcodes, cartons and buyer packing requirements
 - [Knitwear Lab Testing and AQL Inspection](https://linfairwool.cn/blog/blog-60/): Which tests to specify and how to read results

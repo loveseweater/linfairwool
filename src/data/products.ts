@@ -3,6 +3,11 @@ import blog59Content from './blog/blog-59.md?raw'
 import blog60Content from './blog/blog-60.md?raw'
 import blog61Content from './blog/blog-61.md?raw'
 import blog62Content from './blog/blog-62.md?raw'
+import blog63Content from './blog/blog-63.md?raw'
+import blog64Content from './blog/blog-64.md?raw'
+import blog65Content from './blog/blog-65.md?raw'
+import blog66Content from './blog/blog-66.md?raw'
+import blog67Content from './blog/blog-67.md?raw'
 
 export interface Product {
   id: string
@@ -817,6 +822,51 @@ image: '/images/blog/blog-40-offseason.jpg',
     date: 'September 24, 2026',
     category: 'Manufacturing',
     image: '/images/blog/blog-62-fleece-lined.jpg',
+  },
+  {
+    id: 'blog-63',
+    title: '2026 Knitwear Duty Reset: The Landed Cost Guide',
+    excerpt: 'US duty layers now overlap across origins. How knitwear brands should compare landed cost, origin rules and supplier capability before moving production.',
+    content: blog63Content,
+    date: 'December 1, 2026',
+    category: 'Sourcing Guide',
+    image: '/images/blog/blog-63-landed-cost.jpg',
+  },
+  {
+    id: 'blog-64',
+    title: 'EU Digital Product Passport for Knitwear',
+    excerpt: 'What the ESPR textile rule actually requires in 2026, what is only planned, and the supplier data knitwear brands should start collecting now.',
+    content: blog64Content,
+    date: 'December 1, 2026',
+    category: 'Compliance Guide',
+    image: '/images/blog/blog-64-dpp.jpg',
+  },
+  {
+    id: 'blog-65',
+    title: 'Wool Prices 2026: Specifying Merino Knitwear',
+    excerpt: 'Fine wool prices have rallied while supply tightens. How to write a merino knitwear spec that survives price volatility without changing the garment.',
+    content: blog65Content,
+    date: 'December 1, 2026',
+    category: 'Fabric Guide',
+    image: '/images/blog/blog-65-wool-prices.jpg',
+  },
+  {
+    id: 'blog-66',
+    title: 'How AI Search Cites Knitwear Suppliers',
+    excerpt: 'B2B buyers increasingly start supplier research with AI. How knitwear factories should publish verifiable facts so engines can cite them accurately.',
+    content: blog66Content,
+    date: 'December 1, 2026',
+    category: 'Sourcing Guide',
+    image: '/images/blog/blog-66-ai-sourcing.jpg',
+  },
+  {
+    id: 'blog-67',
+    title: 'AW26/27 Knitwear Trends Buyers Can Use',
+    excerpt: 'Seven published trend reports agree on funnel necks, chocolate brown and texture — and disagree on mood. What that means for your knitwear range plan.',
+    content: blog67Content,
+    date: 'December 1, 2026',
+    category: 'Trends',
+    image: '/images/blog/blog-67-aw26-trends.jpg',
   },
 ]
 
