@@ -93,3 +93,9 @@ Rates and policy positions cited here reflect sources read in late November 2026
 Treat the 2026 duty reset as a calculation exercise, not a country slogan. Fix the subheading, confirm the rate, compare landed cost on the same specification, and then let development speed and minimums break the tie. Brands that keep the specification constant across origins get a comparison they can trust; brands that change the product while changing the factory are comparing two different garments.
 
 LINFAIR manufactures knitwear from Dalang, Dongguan with in-house knitting, documented specifications and photo and video QC at every production stage. [Send us your tech pack](https://linfairwool.cn/contact) and we will return a specification-led quote you can compare on landed cost.
+
+## Further Reading
+
+- [Knitwear MOQ and Lead Time Benchmarks for 2026](https://linfairwool.cn/blog/blog-72/)
+- [EU Digital Product Passport for Knitwear](https://linfairwool.cn/blog/blog-64/)
+- [How AI Search Cites Knitwear Suppliers](https://linfairwool.cn/blog/blog-66/)

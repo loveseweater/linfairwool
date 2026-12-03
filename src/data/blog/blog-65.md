@@ -89,3 +89,9 @@ Figures reflect industry compilations read in late November 2026 and are indicat
 The 2026 wool market rewards specifiers, not speculators. Keep gauge, construction and performance fixed; define a micron band and a substitution ladder; re-test whenever yarn changes; and agree a price validity window that matches the market. A garment specified that way can absorb a volatile yarn market without becoming a different sweater.
 
 LINFAIR sources yarn with documented micron and composition data, knits in-house from 3gg to 16gg, and runs dimensional, pilling and colour testing on finished garments. [Send us your merino brief](https://linfairwool.cn/contact) and we will confirm the micron and blend options for your price point.
+
+## Further Reading
+
+- [Materials Matter Standard: RWS and GRS Merge](https://linfairwool.cn/blog/blog-68/)
+- [AW26/27 Knitwear Trends Buyers Can Use](https://linfairwool.cn/blog/blog-67/)
+- [SS27 Knitwear Colours: Lilac Leads the Palette](https://linfairwool.cn/blog/blog-70/)

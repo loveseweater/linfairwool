@@ -97,3 +97,9 @@ Trend reporting is editorial opinion; confirm commercial demand against your own
 The 2026-27 knitwear signal is clearer where sources overlap and noisier where they do not. Build the core on the agreed themes — funnel neck, deeper V, vest, jacquard pattern and texture — with four reusable neutrals. Keep the disputed mood in a small accent capsule. Then specify the details that decide whether the garment works: collar recovery, washed measurements and a test record for every textured style.
 
 LINFAIR develops and manufactures knitwear from Dalang, Dongguan, with in-house jacquard and rib capability, documented specifications and photo and video QC at every stage. [Send us your range plan](https://linfairwool.cn/contact) and we will confirm what can be developed for your market and minimums.
+
+## Further Reading
+
+- [SS27 Knitwear Colours: Lilac Leads the Palette](https://linfairwool.cn/blog/blog-70/)
+- [Wool Prices 2026: Specifying Merino Knitwear](https://linfairwool.cn/blog/blog-65/)
+- [Whole-Garment Knitting Goes Commercial in 2026](https://linfairwool.cn/blog/blog-69/)

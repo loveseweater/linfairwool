@@ -100,3 +100,9 @@ Dates and transition details are reported by certification providers; confirm th
 MMS changes the container, not the discipline. The thresholds that decide whether a claim can be printed — 20% and 50% for recycled content, 5% and 100% for certified wool — remain the numbers to design against. The chain-of-custody rule that breaks most claims is unchanged: every party that takes title needs cover, and every shipment needs its transaction certificate.
 
 LINFAIR produces wool and recycled-blend knitwear from Dalang, Dongguan, with documented chain-of-custody records and per-shipment QC. [Send us your specification](https://linfairwool.cn/contact) and we will confirm which claims your programme can substantiate.
+
+## Further Reading
+
+- [EU Digital Product Passport for Knitwear](https://linfairwool.cn/blog/blog-64/)
+- [EU Green Claims Rules for Knitwear Brands](https://linfairwool.cn/blog/blog-71/)
+- [Wool Prices 2026: Specifying Merino Knitwear](https://linfairwool.cn/blog/blog-65/)

@@ -88,3 +88,9 @@ Colour forecasts are editorial opinion and reported inquiry data, not orders. Co
 SS27 rewards a controlled palette, not a full forecast adoption. Take lilac as the lead signal at 15–30% of the buy, keep a neutral base in oat, cream and light grey-blue, and pick one accent from each forecast system. Then do the unglamorous work that makes a pale colour sell: approve the fibre-specific shade card, set grade 4+ fastness, control the dye temperature and keep a reorderable shade record.
 
 LINFAIR develops colour-led knitwear from Dalang, Dongguan, with in-house dye coordination, shade-card control and documented fastness testing. [Send us your palette](https://linfairwool.cn/contact) and we will confirm what can be sampled for SS27.
+
+## Further Reading
+
+- [AW26/27 Knitwear Trends Buyers Can Use](https://linfairwool.cn/blog/blog-67/)
+- [Wool Prices 2026: Specifying Merino Knitwear](https://linfairwool.cn/blog/blog-65/)
+- [Whole-Garment Knitting Goes Commercial in 2026](https://linfairwool.cn/blog/blog-69/)

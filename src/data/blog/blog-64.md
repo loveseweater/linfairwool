@@ -90,3 +90,9 @@ This article is general information, not legal advice. Confirm requirements for 
 The clothing passport is coming through a delegated act, not through a date you can put in a calendar today. What is already live — the registry, the destruction ban, the harmonised standards — is enough reason to start collecting garment-level evidence with your suppliers. Brands that wait for the final text will find that the data, not the software, is what they are missing.
 
 LINFAIR produces knitwear with documented yarn specifications, stage-by-stage QC and test reports on finished garments. [Send us your style list](https://linfairwool.cn/contact) and we will show the supplier evidence we can provide for each component.
+
+## Further Reading
+
+- [EU Green Claims Rules for Knitwear Brands](https://linfairwool.cn/blog/blog-71/)
+- [Materials Matter Standard: RWS and GRS Merge](https://linfairwool.cn/blog/blog-68/)
+- [2026 Knitwear Duty Reset: The Landed Cost Guide](https://linfairwool.cn/blog/blog-63/)

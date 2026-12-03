@@ -101,3 +101,9 @@ Figures are directional ranges published by manufacturers. Confirm the real mini
 The 2026 benchmarks give a buyer a defensible starting position: 30 pieces per colour on stock yarn is achievable, sampling runs 15–25 days, bulk 30–45 days, and yarn drives 40–60% of the price. Use the numbers to spot an outlier, not to replace a quote. Build the calendar backwards from the in-store date, keep the first drop narrow on colours, and scale the styles that sell.
 
 LINFAIR produces custom knitwear from Dalang, Dongguan, with stock yarn programmes, 3GG–18GG capability and published QC standards. [Send us your brief](https://linfairwool.cn/contact) and we will confirm the realistic minimum, timing and price for your style.
+
+## Further Reading
+
+- [2026 Knitwear Duty Reset: The Landed Cost Guide](https://linfairwool.cn/blog/blog-63/)
+- [How AI Search Cites Knitwear Suppliers](https://linfairwool.cn/blog/blog-66/)
+- [Whole-Garment Knitting Goes Commercial in 2026](https://linfairwool.cn/blog/blog-69/)

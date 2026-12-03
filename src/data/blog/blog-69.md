@@ -94,3 +94,9 @@ Lead-time and waste figures are reported values; confirm them against your own s
 Whole-garment knitting crossed into commercial production in 2026. It earns its place on simple, well-specified styles where one-piece construction removes linking and cutting waste, and where zoned functionality adds value without extra processes. It is less convincing for heavily decorated or many-colour work. The deciding question for a buyer is no longer "can they knit seamless" but "can they programme this style, with this yarn, on this machine, in this cycle."
 
 LINFAIR manufactures knitwear from Dalang, Dongguan, with in-house programming, jacquard and rib capability. [Send us your style brief](https://linfairwool.cn/contact) and we will tell you whether whole-garment or conventional construction is the right route for your programme.
+
+## Further Reading
+
+- [SS27 Knitwear Colours: Lilac Leads the Palette](https://linfairwool.cn/blog/blog-70/)
+- [Knitwear MOQ and Lead Time Benchmarks for 2026](https://linfairwool.cn/blog/blog-72/)
+- [2026 Knitwear Duty Reset: The Landed Cost Guide](https://linfairwool.cn/blog/blog-63/)

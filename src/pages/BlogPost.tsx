@@ -130,10 +130,15 @@ export default function BlogPost() {
   const prevPost = postIndex > 0 ? blogPosts[postIndex - 1] : undefined
   const nextPost = postIndex < blogPosts.length - 1 ? blogPosts[postIndex + 1] : undefined
 
-  // Find related posts (same category, exclude current)
-  const relatedPosts = blogPosts
-    .filter((p) => p.category === post.category && p.id !== post.id)
-    .slice(0, 2)
+  // Find related posts: prefer same category, fill with newest posts so every
+  // article surfaces at least 2 internal links (incl. the latest guides)
+  const sameCategory = post.category
+    ? blogPosts.filter((p) => p.category === post.category && p.id !== post.id)
+    : []
+  const otherPosts = blogPosts.filter(
+    (p) => p.id !== post.id && !sameCategory.includes(p)
+  )
+  const relatedPosts = [...sameCategory, ...otherPosts].slice(0, 2)
 
   // Enhanced Markdown-like rendering
   const renderContent = (text: string) => {

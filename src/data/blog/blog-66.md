@@ -100,3 +100,9 @@ Survey figures cited here come from secondary reporting read in late 2026. Check
 AI answers reward suppliers that state verifiable facts plainly, consistently and in machine-readable form. For knitwear manufacturers that means publishing the gauge range, the machinery, the test standards, the certifications and the limits — with visible Q&A that matches the schema. The brands doing this well are not writing for a model; they are writing answers a buyer can check.
 
 LINFAIR publishes machine-readable Article, FAQPage and BreadcrumbList data on its guides, maintains a current sitemap and `llms.txt`, and states production capabilities in plain text. [Review our factory profile](https://linfairwool.cn/about) or [send a sourcing question](https://linfairwool.cn/contact).
+
+## Further Reading
+
+- [2026 Knitwear Duty Reset: The Landed Cost Guide](https://linfairwool.cn/blog/blog-63/)
+- [Knitwear MOQ and Lead Time Benchmarks for 2026](https://linfairwool.cn/blog/blog-72/)
+- [EU Digital Product Passport for Knitwear](https://linfairwool.cn/blog/blog-64/)

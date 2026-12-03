@@ -102,3 +102,9 @@ Regulatory timelines and guidance can change; confirm the current position with 
 The rule change is about evidence, not about making a different sweater. Vague green language is out; specific, dated, method-stated figures are in. For a knitwear brand, the fastest route to a defensible claim is a PEF or carbon-footprint calculation on one representative style with complete supplier data. For a supplier, it is a reusable data package that answers the brand's questionnaire without a new collection exercise.
 
 LINFAIR manufactures knitwear from Dalang, Dongguan, with documented material composition, facility records and per-shipment QC. [Send us your data request](https://linfairwool.cn/contact) and we will show you what we can substantiate for your programme.
+
+## Further Reading
+
+- [EU Digital Product Passport for Knitwear](https://linfairwool.cn/blog/blog-64/)
+- [Materials Matter Standard: RWS and GRS Merge](https://linfairwool.cn/blog/blog-68/)
+- [2026 Knitwear Duty Reset: The Landed Cost Guide](https://linfairwool.cn/blog/blog-63/)
