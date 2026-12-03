@@ -8,6 +8,11 @@ import blog64Content from './blog/blog-64.md?raw'
 import blog65Content from './blog/blog-65.md?raw'
 import blog66Content from './blog/blog-66.md?raw'
 import blog67Content from './blog/blog-67.md?raw'
+import blog68Content from './blog/blog-68.md?raw'
+import blog69Content from './blog/blog-69.md?raw'
+import blog70Content from './blog/blog-70.md?raw'
+import blog71Content from './blog/blog-71.md?raw'
+import blog72Content from './blog/blog-72.md?raw'
 
 export interface Product {
   id: string
@@ -867,6 +872,51 @@ image: '/images/blog/blog-40-offseason.jpg',
     date: 'December 1, 2026',
     category: 'Trends',
     image: '/images/blog/blog-67-aw26-trends.jpg',
+  },
+  {
+    id: 'blog-68',
+    title: 'Materials Matter Standard: RWS and GRS Merge',
+    excerpt: 'Textile Exchange merges RWS, GRS, RCS, RMS and RAS into one standard on 31 December 2026. What changes for wool knitwear suppliers and what to prepare.',
+    content: blog68Content,
+    date: 'December 3, 2026',
+    category: 'Compliance Guide',
+    image: '/images/blog/blog-68-mms.jpg',
+  },
+  {
+    id: 'blog-69',
+    title: 'Whole-Garment Knitting Goes Commercial in 2026',
+    excerpt: 'Whole-garment 3D knitting moved from trade shows into commercial runs in 2026. Lead times, waste, MOQs and the programming skills buyers should ask for.',
+    content: blog69Content,
+    date: 'December 3, 2026',
+    category: 'Manufacturing',
+    image: '/images/blog/blog-69-wholegarment.jpg',
+  },
+  {
+    id: 'blog-70',
+    title: 'SS27 Knitwear Colours: Lilac Leads the Palette',
+    excerpt: 'SS27 knitwear colour signals from published forecasts: lilac, clay, pasture green and vivid orange. How to specify a spring palette without overcommitting yarn.',
+    content: blog70Content,
+    date: 'December 3, 2026',
+    category: 'Trends',
+    image: '/images/blog/blog-70-ss27-colour.jpg',
+  },
+  {
+    id: 'blog-71',
+    title: 'EU Green Claims Rules for Knitwear Brands',
+    excerpt: 'Since 27 September 2026 the EU bans vague green claims. What knitwear brands and suppliers must measure, substantiate and document before printing a claim.',
+    content: blog71Content,
+    date: 'December 3, 2026',
+    category: 'Compliance Guide',
+    image: '/images/blog/blog-71-greenclaims.jpg',
+  },
+  {
+    id: 'blog-72',
+    title: 'Knitwear MOQ and Lead Time Benchmarks for 2026',
+    excerpt: '2026 knitwear sourcing benchmarks for MOQ, sampling and bulk lead times: 30-piece trials, 15-25 day samples, 30-45 day bulk, and why yarn drives 40-60% of cost.',
+    content: blog72Content,
+    date: 'December 3, 2026',
+    category: 'Sourcing Guide',
+    image: '/images/blog/blog-72-moq.jpg',
   },
 ]
 

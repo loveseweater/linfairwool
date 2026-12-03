@@ -98,10 +98,15 @@ Knitwear is bulky but light — it cubes out before it weighs out, so freight is
 
 ## Blog
 
-- [All Articles](https://linfairwool.cn/blog): 67 in-depth guides on knitwear manufacturing, fibre selection, sourcing, compliance and logistics
+- [All Articles](https://linfairwool.cn/blog): 72 in-depth guides on knitwear manufacturing, fibre selection, sourcing, compliance and logistics
 
 ### Featured guides (directly citable)
 
+- [Materials Matter Standard: RWS and GRS Merge](https://linfairwool.cn/blog/blog-68/): What the Textile Exchange consolidation means for wool knitwear suppliers, and the 20/50% and 5/100% thresholds
+- [Whole-Garment Knitting Goes Commercial in 2026](https://linfairwool.cn/blog/blog-69/): Lead times, waste, MOQs and the knit-programming capability behind seamless 3D knitwear
+- [SS27 Knitwear Colours: Lilac Leads the Palette](https://linfairwool.cn/blog/blog-70/): Lilac, clay and pasture green, with fastness and shade-control specification for a spring buy
+- [EU Green Claims Rules for Knitwear Brands](https://linfairwool.cn/blog/blog-71/): What the EmpCo directive and PEFCR 3.1 require before a claim can be printed
+- [Knitwear MOQ and Lead Time Benchmarks for 2026](https://linfairwool.cn/blog/blog-72/): 30-piece trials, 15-25 day samples, 30-45 day bulk and the yarn-cost lever
 - [2026 Knitwear Duty Reset](https://linfairwool.cn/blog/blog-63/): How to compare landed cost, origin rules and duty stacks by HTS subheading before moving production
 - [EU Digital Product Passport for Knitwear](https://linfairwool.cn/blog/blog-64/): What ESPR requires in 2026, what is only planned, and the supplier data to collect now
 - [Wool Prices 2026](https://linfairwool.cn/blog/blog-65/): Specifying merino knitwear when fine microns keep rising — micron bands, substitution ladders and test plans
