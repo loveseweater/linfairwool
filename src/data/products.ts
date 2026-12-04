@@ -13,6 +13,11 @@ import blog69Content from './blog/blog-69.md?raw'
 import blog70Content from './blog/blog-70.md?raw'
 import blog71Content from './blog/blog-71.md?raw'
 import blog72Content from './blog/blog-72.md?raw'
+import blog73Content from './blog/blog-73.md?raw'
+import blog74Content from './blog/blog-74.md?raw'
+import blog75Content from './blog/blog-75.md?raw'
+import blog76Content from './blog/blog-76.md?raw'
+import blog77Content from './blog/blog-77.md?raw'
 
 export interface Product {
   id: string
@@ -917,6 +922,51 @@ image: '/images/blog/blog-40-offseason.jpg',
     date: 'December 3, 2026',
     category: 'Sourcing Guide',
     image: '/images/blog/blog-72-moq.jpg',
+  },
+  {
+    id: 'blog-73',
+    title: 'Chinese New Year 2027: Knitwear Order Deadlines',
+    excerpt: 'Chinese New Year 2027 falls on 6 February, eleven days earlier than 2026. The confirmed dates, the four order deadlines to get in writing, and how to back-plan a knitwear buy.',
+    content: blog73Content,
+    date: 'December 4, 2026',
+    category: 'Sourcing Guide',
+    image: '/images/blog/blog-73-cny.jpg',
+  },
+  {
+    id: 'blog-74',
+    title: 'Knitwear Pilling Specification: How to Write ISO 12945',
+    excerpt: 'Pilling is the top knitwear complaint. How ISO 12945-1/2/4 grade works, what grade to specify, and the four-part pilling line to put in a purchase order.',
+    content: blog74Content,
+    date: 'December 4, 2026',
+    category: 'Quality & Testing',
+    image: '/images/blog/blog-74-pilling.jpg',
+  },
+  {
+    id: 'blog-75',
+    title: 'US De Minimis Ends: What It Costs Knitwear Shipments',
+    excerpt: 'The $800 duty-free parcel is over. What the de minimis suspension costs knitwear samples and direct-to-consumer shipments, and how to structure entries in 2026-2027.',
+    content: blog75Content,
+    date: 'December 4, 2026',
+    category: 'Trade & Compliance',
+    image: '/images/blog/blog-75-deminimis.jpg',
+  },
+  {
+    id: 'blog-76',
+    title: 'SS27 Knitwear Yarn Trends: Texture Leads the Season',
+    excerpt: '2027 spring/summer knitwear moves to textured surfaces — grain, crinkle, knot, slub and handcraft yarns. The six yarn families, key colours, and how to plan a range.',
+    content: blog76Content,
+    date: 'December 4, 2026',
+    category: 'Trends',
+    image: '/images/blog/blog-76-ss27-yarn.jpg',
+  },
+  {
+    id: 'blog-77',
+    title: 'Knitwear Care Labels and Shrinkage: Getting Both Right',
+    excerpt: 'A care label is a legal document. How ISO 6330 and ISO 5077 measure knitwear shrinkage, what a defensible label contains, and how to match label to fabric.',
+    content: blog77Content,
+    date: 'December 4, 2026',
+    category: 'Quality & Testing',
+    image: '/images/blog/blog-77-care-label.jpg',
   },
 ]
 
