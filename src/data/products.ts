@@ -18,6 +18,11 @@ import blog74Content from './blog/blog-74.md?raw'
 import blog75Content from './blog/blog-75.md?raw'
 import blog76Content from './blog/blog-76.md?raw'
 import blog77Content from './blog/blog-77.md?raw'
+import blog78Content from './blog/blog-78.md?raw'
+import blog79Content from './blog/blog-79.md?raw'
+import blog80Content from './blog/blog-80.md?raw'
+import blog81Content from './blog/blog-81.md?raw'
+import blog82Content from './blog/blog-82.md?raw'
 
 export interface Product {
   id: string
@@ -967,6 +972,51 @@ image: '/images/blog/blog-40-offseason.jpg',
     date: 'December 4, 2026',
     category: 'Quality & Testing',
     image: '/images/blog/blog-77-care-label.jpg',
+  },
+  {
+    id: 'blog-78',
+    title: 'Pantone 2027 Colour of the Year: Aqua Splash for Knitwear',
+    excerpt: 'PANTONE 14-4812 Aqua Splash was announced on 1 December 2026. How the pale blue-green behaves on wool and cashmere, how the six palettes translate into knit ranges, and the spec that stops it drifting.',
+    content: blog78Content,
+    date: 'December 5, 2026',
+    category: 'Trends',
+    image: '/images/blog/blog-78-pantone.jpg',
+  },
+  {
+    id: 'blog-79',
+    title: 'CPSC eFiling for Knitwear: The Certificate Data You Must File',
+    excerpt: 'US eFiling has been mandatory for knitwear shipments since 8 July 2026, and the Foreign Trade Zone extension closes on 8 January 2027. The seven data elements, two filing routes and where shipments fail.',
+    content: blog79Content,
+    date: 'December 6, 2026',
+    category: 'Compliance Guide',
+    image: '/images/blog/blog-79-cpsc.jpg',
+  },
+  {
+    id: 'blog-80',
+    title: 'DPP Data Readiness for Knitwear: What to Collect in 2027',
+    excerpt: 'The EU textiles delegated act is expected in early 2027 and passport duties from mid-2028. Ten data points, the four the dyehouse holds, and a four-quarter plan to get ready before the act lands.',
+    content: blog80Content,
+    date: 'December 7, 2026',
+    category: 'Compliance Guide',
+    image: '/images/blog/blog-80-dpp-data.jpg',
+  },
+  {
+    id: 'blog-81',
+    title: 'December 2026 Wool Market: 1,792 and 2027 Costing',
+    excerpt: 'The AWEX EMI closed at 1,792 AUc/kg clean, up 17.8% on the year. What that adds per garment, when it reaches your yarn price, and how to write a capped wool price adjustment clause.',
+    content: blog81Content,
+    date: 'December 8, 2026',
+    category: 'Market Report',
+    image: '/images/blog/blog-81-wool-market.jpg',
+  },
+  {
+    id: 'blog-82',
+    title: 'Yarn-Dyed, Piece-Dyed or Garment-Dyed: Choosing a Knitwear Dye Method',
+    excerpt: 'Where colour enters the knitting process decides MOQ per colour, lead time, shrinkage allowance and failure modes. A comparison of yarn, piece and garment dyeing, with PO language for each.',
+    content: blog82Content,
+    date: 'December 8, 2026',
+    category: 'Fabric Guide',
+    image: '/images/blog/blog-82-dye-method.jpg',
   },
 ]
 

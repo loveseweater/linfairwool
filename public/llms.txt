@@ -98,10 +98,15 @@ Knitwear is bulky but light — it cubes out before it weighs out, so freight is
 
 ## Blog
 
-- [All Articles](https://linfairwool.cn/blog): 77 in-depth guides on knitwear manufacturing, fibre selection, sourcing, compliance and logistics
+- [All Articles](https://linfairwool.cn/blog): 82 in-depth guides on knitwear manufacturing, fibre selection, sourcing, compliance and logistics
 
 ### Featured guides (directly citable)
 
+- [Pantone 2027 Colour of the Year: Aqua Splash for Knitwear](https://linfairwool.cn/blog/blog-78/): PANTONE 14-4812 Aqua Splash, announced 1 December 2026 — how the pale blue-green dyes on wool, the six palettes and the ΔE spec
+- [CPSC eFiling for Knitwear](https://linfairwool.cn/blog/blog-79/): Mandatory since 8 July 2026, FTZ extension closes 8 January 2027 — the seven certificate data elements and two ACE filing routes
+- [DPP Data Readiness for Knitwear](https://linfairwool.cn/blog/blog-80/): Ten passport data points, the four the dyehouse holds, and a four-quarter plan before the 2027 delegated act
+- [Wool Market December 2026](https://linfairwool.cn/blog/blog-81/): AWEX EMI at 1,792 AUc/kg clean, up 17.8% year on year — cost per garment and a capped price adjustment clause
+- [Yarn-Dyed, Piece-Dyed or Garment-Dyed](https://linfairwool.cn/blog/blog-82/): How dye method sets MOQ per colour, lead time, shrinkage allowance and inspection risk
 - [Chinese New Year 2027: Knitwear Order Deadlines](https://linfairwool.cn/blog/blog-73/): CNY 2027 falls on 6 February, eleven days earlier than 2026 — the four order deadlines and how to back-plan a knitwear buy
 - [Knitwear Pilling Specification: How to Write ISO 12945](https://linfairwool.cn/blog/blog-74/): Pilling grades, rub counts, and the four-part spec line for a purchase order
 - [US De Minimis Ends: What It Costs Knitwear Shipments](https://linfairwool.cn/blog/blog-75/): The $800 duty-free parcel is over — entry routes and shipment structuring for 2026-2027

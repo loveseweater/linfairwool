@@ -69,7 +69,11 @@ export function capTitle(raw: string, max = 60): string {
   // 1) 优先在标点（? . : ; ,）后截断，要求至少保留 45% 预算的正文
   const puncts: number[] = []
   for (let i = 0; i < main.length && i < budget; i++) {
-    if (/[?.!:;,]/.test(main[i]) && i + 1 >= budget * 0.45) puncts.push(i + 1)
+    if (!/[?.!:;,]/.test(main[i])) continue
+    if (i + 1 < budget * 0.45) continue
+    // 数字中的千分位逗号（如 1,792）不是分句点，否则会切出 "... What 1" 这种半截标题
+    if (main[i] === ',' && /\d/.test(main[i - 1] ?? '') && /\d/.test(main[i + 1] ?? '')) continue
+    puncts.push(i + 1)
   }
   // 2) 否则退到词边界
   const at = puncts.length ? puncts[puncts.length - 1] : main.lastIndexOf(' ', budget)
