@@ -23,6 +23,11 @@ import blog79Content from './blog/blog-79.md?raw'
 import blog80Content from './blog/blog-80.md?raw'
 import blog81Content from './blog/blog-81.md?raw'
 import blog82Content from './blog/blog-82.md?raw'
+import blog83Content from './blog/blog-83.md?raw'
+import blog84Content from './blog/blog-84.md?raw'
+import blog85Content from './blog/blog-85.md?raw'
+import blog86Content from './blog/blog-86.md?raw'
+import blog87Content from './blog/blog-87.md?raw'
 
 export interface Product {
   id: string
@@ -1017,6 +1022,51 @@ image: '/images/blog/blog-40-offseason.jpg',
     date: 'December 8, 2026',
     category: 'Fabric Guide',
     image: '/images/blog/blog-82-dye-method.jpg',
+  },
+  {
+    id: 'blog-83',
+    title: 'Private Label Knitwear: A Factory Buyer\'s Guide',
+    excerpt: 'Private label, white label, OEM and ODM are not the same arrangement. The three private label models, what a programme includes, what you must supply and where labelling compliance breaks.',
+    content: blog83Content,
+    date: 'December 9, 2026',
+    category: 'Sourcing Guide',
+    image: '/images/blog/blog-83-private-label.jpg',
+  },
+  {
+    id: 'blog-84',
+    title: 'Custom Cashmere Sweater Manufacturing',
+    excerpt: 'Fibre length, ply, gauge and blend ratio set both hand-feel and about 60% of cashmere cost. How grades translate into yarn specs, indicative FOB bands, and the tech pack clauses that prevent substitution.',
+    content: blog84Content,
+    date: 'December 10, 2026',
+    category: 'Fabric Guide',
+    image: '/images/blog/blog-84-cashmere.jpg',
+  },
+  {
+    id: 'blog-85',
+    title: 'Custom Knit Beanies and Accessories Manufacturing',
+    excerpt: 'Beanies, scarves, gloves and socks as a low-risk entry into private label. Product types, the specs that decide cost, decoration methods compared, and where label minimums blow up a small order.',
+    content: blog85Content,
+    date: 'December 11, 2026',
+    category: 'Sourcing Guide',
+    image: '/images/blog/blog-85-accessories.jpg',
+  },
+  {
+    id: 'blog-86',
+    title: 'Sweater Sample Cost: What Development Costs',
+    excerpt: 'A sample costs four to six times the bulk unit price. The six sample stages with indicative fees, what the fee covers, refund conventions, and how to cut sampling cost without skipping the size set.',
+    content: blog86Content,
+    date: 'December 12, 2026',
+    category: 'Sourcing Guide',
+    image: '/images/blog/blog-86-sample-cost.jpg',
+  },
+  {
+    id: 'blog-87',
+    title: 'Plus Size Knitwear Manufacturing: Grading to 5XL',
+    excerpt: 'Why core grading breaks above XL, the increments that work, yarn consumption rising 25-70% across the range, and the two spec clauses that prevent the most common returns.',
+    content: blog87Content,
+    date: 'December 12, 2026',
+    category: 'Manufacturing',
+    image: '/images/blog/blog-87-plus-size.jpg',
   },
 ]
 

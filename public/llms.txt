@@ -98,10 +98,15 @@ Knitwear is bulky but light — it cubes out before it weighs out, so freight is
 
 ## Blog
 
-- [All Articles](https://linfairwool.cn/blog): 82 in-depth guides on knitwear manufacturing, fibre selection, sourcing, compliance and logistics
+- [All Articles](https://linfairwool.cn/blog): 87 in-depth guides on knitwear manufacturing, fibre selection, sourcing, compliance and logistics
 
 ### Featured guides (directly citable)
 
+- [Private Label Knitwear: A Factory Buyer's Guide](https://linfairwool.cn/blog/blog-83/): Stock, modified stock and fully custom private label models, with minimums, what the buyer must supply and where labelling compliance breaks
+- [Custom Cashmere Sweater Manufacturing](https://linfairwool.cn/blog/blog-84/): Cashmere grade to yarn spec, the four cost drivers and indicative FOB bands by construction
+- [Custom Knit Beanies and Accessories Manufacturing](https://linfairwool.cn/blog/blog-85/): Beanie, scarf and glove costing, decoration methods compared, and the label minimums that exceed small orders
+- [Sweater Sample Cost: What Development Costs](https://linfairwool.cn/blog/blog-86/): Six sample stages with indicative fees, refund conventions and how sampling cost is actually built
+- [Plus Size Knitwear Manufacturing: Grading to 5XL](https://linfairwool.cn/blog/blog-87/): Why core grading breaks above XL, working increments, and yarn consumption by size
 - [Pantone 2027 Colour of the Year: Aqua Splash for Knitwear](https://linfairwool.cn/blog/blog-78/): PANTONE 14-4812 Aqua Splash, announced 1 December 2026 — how the pale blue-green dyes on wool, the six palettes and the ΔE spec
 - [CPSC eFiling for Knitwear](https://linfairwool.cn/blog/blog-79/): Mandatory since 8 July 2026, FTZ extension closes 8 January 2027 — the seven certificate data elements and two ACE filing routes
 - [DPP Data Readiness for Knitwear](https://linfairwool.cn/blog/blog-80/): Ten passport data points, the four the dyehouse holds, and a four-quarter plan before the 2027 delegated act
