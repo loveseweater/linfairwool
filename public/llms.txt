@@ -98,10 +98,15 @@ Knitwear is bulky but light — it cubes out before it weighs out, so freight is
 
 ## Blog
 
-- [All Articles](https://linfairwool.cn/blog): 87 in-depth guides on knitwear manufacturing, fibre selection, sourcing, compliance and logistics
+- [All Articles](https://linfairwool.cn/blog): 92 in-depth guides on knitwear manufacturing, fibre selection, sourcing, compliance and logistics
 
 ### Featured guides (directly citable)
 
+- [Custom Knitwear Manufacturer: How to Choose One](https://linfairwool.cn/blog/blog-88/): The four customisation levels by minimum and lead time, four questions that separate a factory from a trader, and the six variables a comparable quote must contain
+- [Merino Wool Sweater Manufacturing](https://linfairwool.cn/blog/blog-89/): Micron bands from 17.5 to 22.5, comfort factor and CV, matching fibre to gauge, and the five-part PO specification
+- [GOTS 8.0 and Organic Cotton Knitwear](https://linfairwool.cn/blog/blog-90/): GOTS 8.0/8.1 effective 1 March 2027 — the 95% and 70% labelling grades, certification scope, and where organic programmes break
+- [Knitwear Manufacturer vs Trading Company](https://linfairwool.cn/blog/blog-91/): Where a 5-15% commission goes, five questions a trader cannot answer, and the hybrid structure most brands end up with
+- [How to Import Sweaters from China](https://linfairwool.cn/blog/blog-92/): Eight steps from HTS classification to post-entry, the 2026 duty stack by subheading, ISF timing and the CPSC and UFLPA documents
 - [Private Label Knitwear: A Factory Buyer's Guide](https://linfairwool.cn/blog/blog-83/): Stock, modified stock and fully custom private label models, with minimums, what the buyer must supply and where labelling compliance breaks
 - [Custom Cashmere Sweater Manufacturing](https://linfairwool.cn/blog/blog-84/): Cashmere grade to yarn spec, the four cost drivers and indicative FOB bands by construction
 - [Custom Knit Beanies and Accessories Manufacturing](https://linfairwool.cn/blog/blog-85/): Beanie, scarf and glove costing, decoration methods compared, and the label minimums that exceed small orders

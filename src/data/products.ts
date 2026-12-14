@@ -28,6 +28,11 @@ import blog84Content from './blog/blog-84.md?raw'
 import blog85Content from './blog/blog-85.md?raw'
 import blog86Content from './blog/blog-86.md?raw'
 import blog87Content from './blog/blog-87.md?raw'
+import blog88Content from './blog/blog-88.md?raw'
+import blog89Content from './blog/blog-89.md?raw'
+import blog90Content from './blog/blog-90.md?raw'
+import blog91Content from './blog/blog-91.md?raw'
+import blog92Content from './blog/blog-92.md?raw'
 
 export interface Product {
   id: string
@@ -1067,6 +1072,51 @@ image: '/images/blog/blog-40-offseason.jpg',
     date: 'December 12, 2026',
     category: 'Manufacturing',
     image: '/images/blog/blog-87-plus-size.jpg',
+  },
+  {
+    id: 'blog-88',
+    title: 'Custom Knitwear Manufacturer: How to Choose One',
+    excerpt: 'The four customisation levels that differ by an order of magnitude in minimum, four questions that separate a factory from a trader, how to read a quote, and the seven failures to prevent.',
+    content: blog88Content,
+    date: 'December 14, 2026',
+    category: 'Sourcing Guide',
+    image: '/images/blog/blog-88-custom-manufacturer.jpg',
+  },
+  {
+    id: 'blog-89',
+    title: 'Merino Wool Sweater Manufacturing: Micron and Cost',
+    excerpt: 'The micron bands from 17.5 to 22.5, comfort factor and coefficient of variation, matching fibre to gauge, and the five-part purchase order spec that survives production.',
+    content: blog89Content,
+    date: 'December 14, 2026',
+    category: 'Fabric Guide',
+    image: '/images/blog/blog-89-merino.jpg',
+  },
+  {
+    id: 'blog-90',
+    title: 'Organic Cotton Knitwear and the GOTS 2027 Deadline',
+    excerpt: 'GOTS 8.0 and 8.1 become effective 1 March 2027 — the two labelling grades, what the version change costs a dyehouse, and where organic programmes break.',
+    content: blog90Content,
+    date: 'December 14, 2026',
+    category: 'Compliance Guide',
+    image: '/images/blog/blog-90-organic-cotton.jpg',
+  },
+  {
+    id: 'blog-91',
+    title: 'Knitwear Manufacturer vs Trading Company',
+    excerpt: 'Five questions a trader cannot answer, where the 12% commission actually goes, when aggregation is worth paying for, and the hybrid structure most brands end up with.',
+    content: blog91Content,
+    date: 'December 14, 2026',
+    category: 'Sourcing Guide',
+    image: '/images/blog/blog-91-factory-vs-trader.jpg',
+  },
+  {
+    id: 'blog-92',
+    title: 'Importing Sweaters from China: Documents and Duty',
+    excerpt: 'Eight steps from HTS classification to post-entry, the 2026 duty stack by subheading, ISF timing, CPSC and UFLPA documents, and the eight points where new importers lose money.',
+    content: blog92Content,
+    date: 'December 14, 2026',
+    category: 'Trade & Compliance',
+    image: '/images/blog/blog-92-import.jpg',
   },
 ]
 

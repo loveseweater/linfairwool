@@ -12,7 +12,9 @@ function extractFaqs(content: string): { q: string; a: string }[] {
   const faqs: { q: string; a: string }[] = []
   let inFaq = false
   let current: { q: string; a: string } | null = null
-  for (const line of content.split('\n')) {
+  for (const rawLine of content.split('\n')) {
+    // CRLF 兜底：部分编辑器会写入 \r\n，会让 **问题** 行的行尾断言失效
+    const line = rawLine.replace(/\r$/, '')
     if (line.startsWith('## ')) {
       if (current) { faqs.push(current); current = null }
       inFaq = line.replace('## ', '').trim().toLowerCase() === 'faq'

@@ -120,6 +120,7 @@ LINFAIR quotes sample fees net of bulk credit, includes one revision, and return
 
 ## Further Reading
 
+- [Custom Knitwear Manufacturer: How to Choose One](https://linfairwool.cn/blog/blog-88/)
 - [Sampling in Knitwear Sourcing: What Each Sample Stage Actually Proves](https://linfairwool.cn/blog/blog-54/)
 - [How to Write a Knitwear Tech Pack: The 12 Specs Every Factory Needs](https://linfairwool.cn/blog/blog-45/)
 - [How Much Does It Cost to Manufacture a Sweater in 2026?](https://linfairwool.cn/blog/blog-41/)

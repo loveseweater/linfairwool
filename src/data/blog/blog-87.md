@@ -120,6 +120,7 @@ LINFAIR develops plus size knitwear on plus-specific blocks rather than graded c
 
 ## Further Reading
 
+- [Custom Knitwear Manufacturer: How to Choose One](https://linfairwool.cn/blog/blog-88/)
 - [Knitwear Size Charts and Grading: Getting Your Sweater Fit Right for US, EU and UK Markets](https://linfairwool.cn/blog/blog-47/)
 - [How to Write a Knitwear Tech Pack: The 12 Specs Every Factory Needs](https://linfairwool.cn/blog/blog-45/)
 - [Knitwear Care Labels and Shrinkage: Getting Both Right](https://linfairwool.cn/blog/blog-77/)

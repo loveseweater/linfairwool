@@ -125,6 +125,7 @@ LINFAIR runs private label knitwear programmes in Dalang, Dongguan, from stock s
 
 ## Further Reading
 
+- [Custom Knitwear Manufacturer: How to Choose One](https://linfairwool.cn/blog/blog-88/)
 - [OEM vs ODM: Which Knitwear Manufacturing Model Is Right for Your Brand?](https://linfairwool.cn/blog/blog-3/)
 - [Sweater Labels and Care Tags: Compliance Rules for US, EU and UK Markets](https://linfairwool.cn/blog/blog-52/)
 - [Knitwear MOQ and Lead Time Benchmarks for 2026](https://linfairwool.cn/blog/blog-72/)

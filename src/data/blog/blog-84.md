@@ -128,6 +128,7 @@ LINFAIR knits custom cashmere and cashmere-blend programmes in Dalang, Dongguan,
 
 ## Further Reading
 
+- [Custom Knitwear Manufacturer: How to Choose One](https://linfairwool.cn/blog/blog-88/)
 - [Cashmere Grades Explained: How to Tell Real Quality From Cheap Blends](https://linfairwool.cn/blog/blog-53/)
 - [The Truth About Cashmere Blends: What 5% Cashmere Really Means](https://linfairwool.cn/blog/blog-17/)
 - [Knitwear Pilling Specification: How to Write ISO 12945](https://linfairwool.cn/blog/blog-74/)

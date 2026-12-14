@@ -118,6 +118,7 @@ LINFAIR produces custom beanies, scarves, gloves and socks alongside its sweater
 
 ## Further Reading
 
+- [Custom Knitwear Manufacturer: How to Choose One](https://linfairwool.cn/blog/blog-88/)
 - [Low MOQ Sweater Manufacturing: How to Launch a Knitwear Brand with 100 Pieces](https://linfairwool.cn/blog/blog-42/)
 - [Fleece-Lined Knitwear Manufacturing: Construction, Testing and Specification](https://linfairwool.cn/blog/blog-62/)
 - [Knitwear Gauge and Yarn Count Explained: GG, Nm, Ne and What 2/28 Means](https://linfairwool.cn/blog/blog-59/)
