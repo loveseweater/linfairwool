@@ -114,7 +114,7 @@ The ranges below are indicative 2026 FOB pricing for a 12GG knit, in US dollars,
 | Crewneck sweater, 12GG | 70/30 wool-nylon | US$26–40 |
 | Cardigan, 7GG | Lambswool | US$34–52 |
 | Beanie | Merino rib | US$3.50–7.50 |
-| Scarf | Cashmere, 200×35cm | US$18–38 |
+| Scarf | Cashmere, 200×35cm | US$24–44 |
 
 Custom cashmere carries the widest range because grade, micron and weight vary more than in any other fibre — see [Custom Cashmere Sweater Manufacturing](https://linfairwool.cn/blog/blog-84/) for what drives the spread. Accessories have their own minimum logic in [Custom Knit Beanies and Accessories](https://linfairwool.cn/blog/blog-85/).
 
@@ -146,6 +146,9 @@ LINFAIR is a knitwear manufacturer in Dalang, Dongguan, running 3GG to 16GG flat
 
 ## Further Reading
 
+- [2027 Knitwear Sourcing Calendar: Month by Month](https://linfairwool.cn/blog/blog-93/)
+- [Sweater Manufacturer in Dongguan: What to Check](https://linfairwool.cn/blog/blog-94/)
+- [Knitwear OEM Manufacturer: What OEM Covers](https://linfairwool.cn/blog/blog-95/)
 - [Why Choose a Chinese Knitwear Manufacturer? Quality, Cost & Reliability](https://linfairwool.cn/blog/blog-1/)
 - [How to Vet a Knitwear Factory: A Buyer's Checklist](https://linfairwool.cn/blog/blog-56/)
 - [Private Label Knitwear: A Factory Buyer's Guide](https://linfairwool.cn/blog/blog-83/)

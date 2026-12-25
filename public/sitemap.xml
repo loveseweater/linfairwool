@@ -407,7 +407,7 @@
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
-  <url><loc>https://linfairwool.cn/blog/blog-73/</loc><lastmod>2026-12-04</lastmod>
+  <url><loc>https://linfairwool.cn/blog/blog-73/</loc><lastmod>2026-12-25</lastmod>
     <priority>0.7</priority>
     <changefreq>monthly</changefreq>
   </url>
@@ -484,6 +484,26 @@
     <changefreq>monthly</changefreq>
   </url>
   <url><loc>https://linfairwool.cn/blog/blog-92/</loc><lastmod>2026-12-14</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url><loc>https://linfairwool.cn/blog/blog-93/</loc><lastmod>2026-12-25</lastmod>
+    <priority>0.9</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url><loc>https://linfairwool.cn/blog/blog-94/</loc><lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url><loc>https://linfairwool.cn/blog/blog-95/</loc><lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url><loc>https://linfairwool.cn/blog/blog-96/</loc><lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url><loc>https://linfairwool.cn/blog/blog-97/</loc><lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>

@@ -33,6 +33,11 @@ import blog89Content from './blog/blog-89.md?raw'
 import blog90Content from './blog/blog-90.md?raw'
 import blog91Content from './blog/blog-91.md?raw'
 import blog92Content from './blog/blog-92.md?raw'
+import blog93Content from './blog/blog-93.md?raw'
+import blog94Content from './blog/blog-94.md?raw'
+import blog95Content from './blog/blog-95.md?raw'
+import blog96Content from './blog/blog-96.md?raw'
+import blog97Content from './blog/blog-97.md?raw'
 
 export interface Product {
   id: string
@@ -1117,6 +1122,51 @@ image: '/images/blog/blog-40-offseason.jpg',
     date: 'December 14, 2026',
     category: 'Trade & Compliance',
     image: '/images/blog/blog-92-import.jpg',
+  },
+  {
+    id: 'blog-93',
+    title: '2027 Knitwear Sourcing Calendar: Month by Month',
+    excerpt: 'The confirmed 2027 Chinese holiday dates from the State Council notice, the production and freight lead times behind them, and how to back-plan a knitwear order around a 5-13 February Spring Festival.',
+    content: blog93Content,
+    date: 'December 25, 2026',
+    category: 'Sourcing Guide',
+    image: '/images/blog/blog-93-calendar.jpg',
+  },
+  {
+    id: 'blog-94',
+    title: 'Sweater Manufacturer in Dongguan: What to Check',
+    excerpt: 'What the Dalang cluster actually contains, why Dongguan wins on speed rather than labour cost, and the five checks that separate a factory from a trading office using the city name.',
+    content: blog94Content,
+    date: 'December 25, 2026',
+    category: 'Sourcing Guide',
+    image: '/images/blog/blog-94-dongguan.jpg',
+  },
+  {
+    id: 'blog-95',
+    title: 'Knitwear OEM Manufacturer: What OEM Covers',
+    excerpt: 'Why the knit program is the real asset in an OEM order, the seven clauses an OEM contract needs, the 10-20% premium at small volume, and the four disputes that happen after bulk.',
+    content: blog95Content,
+    date: 'December 25, 2026',
+    category: 'Manufacturing',
+    image: '/images/blog/blog-95-oem.jpg',
+  },
+  {
+    id: 'blog-96',
+    title: 'Sustainable Knitwear Supplier: Evidence to Ask For',
+    excerpt: 'Four sustainability claims and the hard evidence behind each, what every certificate actually proves, what a factory can and cannot give you on carbon, and the three claims that get brands into trouble.',
+    content: blog96Content,
+    date: 'December 25, 2026',
+    category: 'Compliance Guide',
+    image: '/images/blog/blog-96-sustainable.jpg',
+  },
+  {
+    id: 'blog-97',
+    title: 'Cashmere Scarf Manufacturer: MOQ, Weight and Cost',
+    excerpt: 'Standard scarf dimensions and finished weights, yarn and gauge specification, FOB ranges by size, the label minimums that exceed small orders, and four quality failures that generate returns.',
+    content: blog97Content,
+    date: 'December 25, 2026',
+    category: 'Fabric Guide',
+    image: '/images/blog/blog-97-scarf.jpg',
   },
 ]
 

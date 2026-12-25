@@ -9,9 +9,9 @@ Some dates are fixed by the lunar calendar, some by the State Council, and some 
 | Item | 2027 status |
 |---|---|
 | Lunar New Year's Day | Saturday 6 February 2027 |
-| Statutory Spring Festival holiday (mainland) | 5–8 February 2027 (four days) |
-| Length of official break | Not yet announced; a Friday New Year's Eve can produce a 9-day break |
-| Make-up working days | Not yet announced |
+| Statutory Spring Festival holiday (mainland) | 5–13 February 2027 — nine days, from New Year's Eve to the eighth day of the first lunar month |
+| Length of official break | Confirmed at nine days by the State Council notice of 5 November 2026 |
+| Make-up working days | Sunday 31 January and Sunday 14 February 2027 |
 | Lantern Festival | Saturday 20 February 2027 |
 | Factory last production day / restart date | Set by each factory — ask in writing |
 
@@ -19,7 +19,7 @@ The statutory holiday is only the part every factory shares. Around it, each fac
 
 ## How Long Factories Actually Stop
 
-The official break is four to nine days depending on the final State Council notice. The real disruption is four to six weeks. Output does not stop on a Thursday and restart on a Monday — it ramps down and ramps back up, and both ends are slower than the calendar suggests.
+The official break in 2027 is nine days, 5–13 February, confirmed by the State Council notice of 5 November 2026. The real disruption is still four to six weeks. Output does not stop on a Thursday and restart on a Monday — it ramps down and ramps back up, and both ends are slower than the calendar suggests.
 
 A typical pattern reported by sourcing agents:
 
@@ -76,13 +76,13 @@ For replenishment, reorder roughly four to six weeks earlier than a normal seaso
 ## FAQ
 
 **When is Chinese New Year 2027?**
-Lunar New Year's Day is Saturday 6 February 2027. The statutory Spring Festival holiday runs 5–8 February, and the official break length is announced by the State Council closer to the date; a Friday New Year's Eve can produce a nine-day break.
+Lunar New Year's Day is Saturday 6 February 2027. The statutory Spring Festival holiday runs 5–13 February – nine days, from New Year's Eve to the eighth day of the first lunar month – with 31 January and 14 February as make-up working days. Factories still lose four to six weeks of effective capacity to the ramp-down and restart.
 
 **When should I place a knitwear order to ship before Chinese New Year 2027?**
 For most knitwear, approve the pre-production sample and pay the deposit by early December 2026, and plan to load around late January 2027. Confirm the supplier's last loading date in writing.
 
 **How long are Chinese knitwear factories actually closed?**
-The public holiday is four to nine days, but the real disruption is four to six weeks once the ramp-down before the holiday and the slow restart after it are counted. Plan for reduced output from late January through early March.
+The public holiday in 2027 is nine days (5–13 February), but the real disruption is four to six weeks once the ramp-down before the holiday and the slow restart after it are counted. Plan for reduced output from late January through early March.
 
 **Can I ship by air if my order runs late?**
 Yes, if production finishes before the factory closes and air space is available. Air freight costs several times more per kilogram, so decide early whether a partial air shipment is worth it rather than paying a premium at the last minute.

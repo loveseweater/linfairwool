@@ -90,7 +90,7 @@ Two things are commonly assumed to be included and are not.
 | PP sample and approval | 10–15 days |
 | **Total to production release** | **7–10 weeks** |
 
-A brand planning to launch in September needs to start sampling in May or early June, and that is before Chinese New Year is factored in — the 2027 holiday falls on 6 February, and factories ramp down for two weeks before it and ramp up slowly after.
+A brand planning to launch in September needs to start sampling in May or early June, and that is before Chinese New Year is factored in — the 2027 holiday runs 5–13 February, and factories ramp down for two weeks before it and ramp up slowly after.
 
 ## FAQ
 
